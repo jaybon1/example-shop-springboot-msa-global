@@ -1,4 +1,4 @@
-package com.example.shop.global.infrastructure.persistence.entity;
+package com.example.shop.global.infrastructure.jpa.entity;
 
 import jakarta.persistence.*;
 import lombok.Getter;
